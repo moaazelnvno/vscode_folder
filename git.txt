@@ -13,8 +13,13 @@ remote   |------
 git init 
 
 git status
-git log --oneline
+git log --oneline --all
 
 git add .
 
 git commit -m "initial commit"
+
+git checkout 08ea4bc
+
+
+
