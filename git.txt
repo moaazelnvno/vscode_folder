@@ -31,21 +31,13 @@ git switch moaaz
 git merge <second branch>
 
 
-git branch -m main 
+git branch -m main    <<هغير تسمية البرانش من ماستر ل مين>>>>
 
 git remote add -->any_origin_name https://github.com/w70772708-design/SmartCampusWaste.git
 git remote -v
 
-git push -u -->any_origin_name     master
+git push -u -->any_origin_name     main
 
-git pull origin main 
+git pull -->any_origin_name        main 
 
 
-can you see me!!!!!!!!!
-
-no i can't prooo
-
-hello proooooooooooooooo
- 
-
- from moaaz branch hellooooooo
