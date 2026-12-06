@@ -18,6 +18,3 @@ git log --oneline
 git add .
 
 git commit -m "initial commit"
-
-
-
