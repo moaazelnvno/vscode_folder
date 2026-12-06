@@ -1,0 +1,23 @@
+git config --global user.email "moaazgame1234@gmail.com"
+
+git config --global user.name "Moaaz"
+
+git config --list
+
+
+local    |------
+ two types      |>  reposotory
+remote   |------
+
+
+git init 
+
+git status
+git log --oneline
+
+git add .
+
+git commit -m "initial commit"
+
+
+
