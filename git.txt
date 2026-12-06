@@ -29,3 +29,9 @@ git switch moaaz
 
 
 git merge <second branch>
+
+
+
+
+
+git remote -v
