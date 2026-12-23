@@ -9,7 +9,7 @@ print(tall_pokemon)
 
 print("#" * 60)
 
-heavy_pokemon = df[df["Weight"] > 100]
+heavy_pokemon = df["Weight"] > 100
 print(heavy_pokemon)
 
 print("#" * 60)
