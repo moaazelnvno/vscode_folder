@@ -7,8 +7,8 @@ x = np.array([2023, 2024 , 2025 , 2026])
 y1 = np.array([15, 25 , 30 , 20])
 y2 = np.array([17 , 23 , 38 , 20])
 
-line_style = dict(marker ="*"                    # . in cervies
-                  , markersize = 15                # . in cervies
+line_style = dict(                    # . in cervies
+                   markersize = 15                # . in cervies
                   , markerfacecolor = "#2e4146"  # . in cervies
                   , markeredgecolor = "#ff0080"  # . in cervies
                   , linestyle = "dashed"           # . in lines         

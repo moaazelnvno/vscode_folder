@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-# Bar chart = Circular chart divided into slices to show percentages of the total.
+# Pie chart = Circular chart divided into slices to show percentages of the total.
 #             Good for visualizing distrubution among categories.
 
 categories = ["Freshmen" , "Sophmores" , "Juniors" , "Seniors"]

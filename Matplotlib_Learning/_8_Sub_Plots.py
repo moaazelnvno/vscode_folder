@@ -6,7 +6,7 @@ import numpy as np
 
 x = np.array([1 , 2 , 3 , 4 , 5])
 
-figure , axes = plt.subplots(2 , 2) #3 rows ,  2 columns
+figure , axes = plt.subplots(2 , 2) #2 rows ,  2 columns
 
 axes[0 , 0].plot(x , x*2 , color = "red")
 axes[0 , 0].set_title("x * 2")

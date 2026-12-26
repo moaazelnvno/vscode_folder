@@ -12,8 +12,7 @@ y = [5 , 10 , 15 , 20 , 25]
 # عشان اظهر الشبكة علي الرسم البياني
 plt.grid(axis='both',   #or (axis='y' horizontal lines) or (axis='x' vertical lines) 
          color='green',
-         linestyle='--',
-         linewidth=2)
+         linestyle='--')
 
 
 plt.plot(x , y)
